@@ -4,7 +4,7 @@ These are two separate **paper-testing** strategies. Keep their alerts, trade lo
 
 ## 1. Timed GEX tag-and-hold
 
-![SPCX replay: a rejection at the $142 GEX level confirms a put signal, but the stock stays above the halfway level and triggers the time exit.](docs/assets/gex-timed-example.svg)
+![SPCX replay: a rejection at the $142 GEX level confirms a put signal, but the stock stays above the halfway level and triggers the time exit.](gex-timed-example.svg)
 
 At **10:00 a.m. ET**, freeze the GEX map. The **MVC** is the strongest absolute net GEX level in the map window and sets the direction and target. The **reaction node** is the level on the other side of spot that the stock needs to tag and reject. No entry until a second five-minute candle stays entirely on the trade side of that node.
 
@@ -17,7 +17,7 @@ See the [full GEX rules](strategy-timed-exit.md) and [scanner replay instruction
 
 ## 2. Benchmark pullback
 
-![Illustrative long setup: the dashed SMH benchmark ends up 0.40%; AMD ends up 0.80% after a five-minute pullback and a five-minute turn back up.](docs/assets/benchmark-pullback-example.svg)
+![Illustrative long setup: the dashed SMH benchmark ends up 0.40%; AMD ends up 0.80% after a five-minute pullback and a five-minute turn back up.](benchmark-pullback-example.svg)
 
 **The benchmark sets the direction. The stock is the one that pulls back.** No GEX map or MVC is used.
 
