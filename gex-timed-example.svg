@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="335" viewBox="0 0 760 335" role="img" aria-labelledby="title desc">
+  <title id="title">Timed GEX put replay on SPCX, November 2, 2026</title>
+  <desc id="desc">At 10:30 Eastern, SPCX tags the 142-dollar reaction level with a high of 142.02 and closes below it. The 10:35 candle holds below, confirming a put at a stock reference of 141.84 with a 142.03 stock stop and a 135-dollar MVC. The 11:20 price of 141.09 is above 138.42 halfway to target, triggering the timed exit.</desc>
+  <style>
+    svg { --bg:#f8fafc; --fg:#172435; --quiet:#4c5c6e; --line:#cbd5e1; --region:#e9f2f7; --stock:#126278; --level:#795000; font:15px system-ui,sans-serif; }
+    @media (prefers-color-scheme:dark) { svg { --bg:#101820; --fg:#e7eef5; --quiet:#b2c2d1; --line:#3a4b5c; --region:#1b2b35; --stock:#73d0e7; --level:#f8bf68; } }
+    text { fill:var(--fg); }
+    .secondary { fill:var(--quiet); font-size:14px; }
+    .heading { font-size:22px; font-weight:600; }
+    .label { font-weight:600; }
+    .level { stroke:var(--level); stroke-width:1.5; stroke-dasharray:6 4; }
+    .structure { stroke:var(--line); stroke-width:1; }
+  </style>
+  <rect x="0" y="0" width="760" height="335" rx="10" fill="var(--bg)"/>
+  <text class="heading" x="24" y="33">SPCX · Timed GEX put replay</text>
+  <text class="secondary" x="24" y="55">November 2, 2026 · Stock price in USD · Times in ET</text>
+  <line class="structure" x1="380" y1="70" x2="380" y2="310"/>
+  <text class="label" x="24" y="85">Entry: tag, then hold below</text>
+  <text class="label" x="405" y="85">Exit: check progress at 45 minutes</text>
+  <line class="level" x1="43" y1="111" x2="350" y2="111"/>
+  <text class="secondary" x="43" y="130">$142 reaction</text>
+  <g fill="var(--stock)" stroke="var(--stock)" stroke-width="2">
+    <line x1="169" y1="108.6" x2="169" y2="233.4"/>
+    <rect x="150" y="138.6" width="38" height="56.4" rx="2"/>
+    <line x1="283" y1="120.6" x2="283" y2="211.8"/>
+    <rect x="264" y="130.2" width="38" height="8.4" rx="2"/>
+  </g>
+  <g text-anchor="middle">
+    <text class="label" x="169" y="258">10:30</text>
+    <text class="label" x="283" y="258">10:35</text>
+    <text class="secondary" x="169" y="278">Tags and rejects</text>
+    <text class="secondary" x="283" y="278">Put signal · $141.84</text>
+  </g>
+  <text class="label" x="43" y="310">Stock stop $142.03</text>
+  <text class="secondary" x="191" y="310">1¢ above the high</text>
+  <rect x="421" y="95" width="298" height="75" fill="var(--region)"/>
+  <line class="level" x1="421" y1="170.6" x2="719" y2="170.6"/>
+  <line class="structure" x1="421" y1="239" x2="719" y2="239"/>
+  <polyline points="421,102.2 454.1,110.4 520.3,118 586.6,123.8 652.8,122.2 719,117.2" fill="none" stroke="var(--stock)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="421" cy="102.2" r="4" fill="var(--stock)"/>
+  <circle cx="719" cy="117.2" r="4" fill="var(--stock)"/>
+  <text x="708" y="143" text-anchor="end">11:20 · $141.09</text>
+  <text class="secondary" x="427" y="163">Halfway to target · $138.42</text>
+  <text class="secondary" x="427" y="232">MVC target · $135</text>
+  <text class="secondary" x="421" y="263">10:35</text>
+  <text class="secondary" x="719" y="263" text-anchor="end">11:20</text>
+  <text class="label" x="421" y="310">Time exit: still above halfway</text>
+</svg>
